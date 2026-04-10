@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang='nl'><head><meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>oerWOUT – Jungle Game</title>
+<link rel='stylesheet' href='style.css'></head><body>
+<div id='introScreen'>
+ <h1>Welkom bij oerWOUT!</h1>
+ <img src='wout.png' id='introWout'>
+ <p>Vul je naam in en schakel geluid in:</p>
+ <input id='playerNameInput' placeholder='Jouw naam' />
+ <button id='soundBtn'>Geluid inschakelen</button>
+ <button id='introBtn' style='display:none;'>Ga verder</button>
+</div>
+<div id='startScreen' style='display:none;'>
+  <h1>oerWOUT</h1>
+  <button id='startBtn'>Start Spel</button>
+</div>
+<div id='gameContainer' style='display:none;'>
+  <div id='score'>Score: 0</div>
+  <div id='timer'>Tijd: 30</div>
+  <img id='player' src='wout.png'>
+</div>
+<div id='restartScreen' style='display:none;'>
+  <h2 id='endMessage'></h2>
+  <h3 id='finalScore'></h3>
+  <button id='restartBtn'>Herstart</button>
+</div>
+<audio id='music' src='music.mp3' loop></audio>
+<audio id='goodSound' src='good.mp3'></audio>
+<audio id='badSound' src='bad.mp3'></audio>
+<audio id='spawnSound' src='spawn.mp3'></audio>
+<audio id='warningSound' src='warn.mp3'></audio>
+<audio id='startSound' src='start.mp3'></audio>
+<audio id='winSound' src='win.mp3'></audio>
+<audio id='loseSound' src='lose.mp3'></audio>
+<script src='game.js'></script>
+</body></html>
